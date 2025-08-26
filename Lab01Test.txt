@@ -1,0 +1,10 @@
+//Lab01Test.txt
+//Danny Keuning
+//COSC1030, Section 10(?)
+//Lab01
+//8/26/25
+
+What do you want, Commander Keuning?
+
+C:\Users\dkeuning\source\repos\Lab01\x64\Debug\Lab01.exe (process 6384) exited with code 0 (0x0).
+Press any key to close this window . . .
